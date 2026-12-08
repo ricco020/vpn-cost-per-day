@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a VPN costs per day: 38 daily price readings (Nov 1 to Dec 8, 2026)</title>
+<meta name="description" content="The first bill of the cheapest long plan of Surfshark, NordVPN and Proton VPN, read once a day for 38 days and divided by the number of days it covers. Raw CSV included.">
+<link rel="canonical" href="https://ricco020.github.io/vpn-cost-per-day/">
+<style>
+:root{--ink:#1d1a16;--paper:#f2efe6;--rule:#cbc3b0;--acc:#a3361f;--muted:#5f5a50}
+body{font-family:Georgia,"Times New Roman",serif;background:var(--paper);color:var(--ink);max-width:860px;margin:0 auto;padding:2rem 1.2rem;line-height:1.55}
+h1{font-size:1.6rem;margin:.2rem 0 .8rem}
+h2{font-size:1.1rem;margin-top:2rem;border-bottom:2px solid var(--ink);padding-bottom:.2rem}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}
+th,td{border-bottom:1px solid var(--rule);padding:.3rem .4rem;text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead th{border-bottom:2px solid var(--ink)}
+b{color:var(--acc)}
+.note{color:var(--muted);font-size:.9rem}
+code{font-family:"DejaVu Sans Mono",Menlo,monospace;font-size:.9em}
+</style>
+</head>
+<body>
+<h1>What a VPN costs per day: 38 daily price readings</h1>
+<p>A script read the cheapest long plan on <code>surfshark.com/fr/pricing</code>, <code>nordvpn.com/fr/pricing</code> and <code>protonvpn.com/pricing</code> once a day, from November 1 to December 8, 2026. Each row below takes the first bill (the amount charged at checkout) and divides it by the number of days the plan covers (months x 30.44).</p>
+
+<h2>Cost per day on the latest reading</h2>
+<table><thead><tr><th>Provider</th><th>Read on</th><th>Per month</th><th>First bill</th><th>Per day</th><th>Range over the log</th><th>Days read</th></tr></thead>
+<tbody>
+<tr><td>Surfshark</td><td>2026-12-08</td><td>EUR 2.09</td><td>EUR 56.43 / 27 months</td><td><b>EUR 0.069</b></td><td>EUR 0.065 to 0.082</td><td>38 of 38</td></tr>
+<tr><td>NordVPN</td><td>2026-12-08</td><td>EUR 2.99</td><td>EUR 80.73 / 27 months</td><td><b>EUR 0.098</b></td><td>EUR 0.098 to 0.115</td><td>38 of 38</td></tr>
+<tr><td>Proton VPN</td><td>2026-12-01</td><td>USD 2.49</td><td>USD 59.76 / 24 months</td><td><b>USD 0.082</b></td><td>USD 0.082 to 0.082</td><td>26 of 38</td></tr>
+</tbody></table>
+<p class="note">Surfshark and NordVPN bill 27 months on their 2-year offer, Proton VPN bills 24 months in USD. The script could not read the Proton VPN price on 12 days (November 20 to 24, then every day from December 2), so its last value is older than the other two.</p>
+
+<h2>What the numbers say</h2>
+<ul>
+<li>On a long plan, a VPN costs between about 7 and 10 cents a day. That is the whole first bill spread over the term, not a teaser price.</li>
+<li>The cheapest per-day price in the log was Surfshark at EUR 0.065 during Black Friday. NordVPN went from EUR 0.115 to EUR 0.098 a day on November 14 and stayed there.</li>
+<li>These figures only hold if you keep the plan for the full term. The first bill is paid upfront, and the renewal price is not part of this log: check it before buying.</li>
+</ul>
+<p>Whether 7 to 10 cents a day is worth paying depends on what you use it for: public Wi-Fi, streaming abroad and hiding traffic from your ISP are good reasons, "total anonymity" is not. AnonymFlow sorts this out case by case in <a href="https://www.anonymflow.com/en/blog/are-vpns-worth-it">Is a VPN worth it in 2026?</a>.</p>
+
+<h2>Raw data</h2>
+<p><a href="readings.csv">readings.csv</a>: one row per provider per day (<code>date,provider,status,price_per_month,first_bill_total,months,currency,cost_per_day</code>). <code>NOT_READ</code> means the script could not read the price that day: it is left empty, never filled in.</p>
+<p class="note">Static page, no tracking, no affiliate links. Prices change often: check the provider's page before buying.</p>
+</body>
+</html>
